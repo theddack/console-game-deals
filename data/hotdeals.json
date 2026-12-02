@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-01T15:34+09:00",
+ "updated": "2026-12-02T12:58+09:00",
  "errors": [],
- "fail_streak": {},
+ "fail_streak": {
+  "루리웹": 1
+ },
  "items": [
   {
    "id": "루리웹:109503",
@@ -212,16 +214,6 @@
    "kind": "game",
    "posted": "2026-11-25T14:28+09:00",
    "first_seen": "2026-11-26T08:44+09:00"
-  },
-  {
-   "id": "루리웹:109344",
-   "source": "루리웹",
-   "title": "이마트 오프라인)스위치2 정품 카메라(29,900/0)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109344",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-11-24T20:59+09:00",
-   "first_seen": "2026-11-24T20:59+09:00"
   }
  ]
 }
