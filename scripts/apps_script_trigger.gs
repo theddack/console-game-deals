@@ -2,7 +2,8 @@
 // GitHub Actions 예약은 몇 시간씩 늦게 돈다 (게임 수집 09:23 예약이 15:46에, 30분마다 예약한 핫딜이 4~9시간 간격으로,
 // 2026-11-05~12). 그래서 실행을 여기서 시각에 맞춰 건다.
 // - 게임 할인 수집 (collect.yml): KST 09·19시 10분 전후. 수집 작업 안에서 텔레그램 브리핑까지 이어서 보낸다
-// - 핫딜 (hotdeals.yml): 30분마다. 뽐뿌 RSS 는 1시간 남짓 분량이라 자주 받아야 놓치지 않는다
+// - 핫딜 (hotdeals.yml): KST 09·13·17·21시 하루 4번. 루리웹 핫딜 RSS 는 28개(낮 기준 14시간 남짓)라 4시간 간격이면 놓치지 않는다.
+//   루리웹에 부담을 주지 않으려고 30분마다에서 줄였다 (2026-12-03). 뽐뿌 RSS 는 1시간 남짓 분량이라 일부만 잡힌다
 //
 // 설정 (한 번)
 // 1. script.google.com → 새 프로젝트 → 이 코드를 붙여 넣기 (이미 있으면 전체를 이 코드로 바꾸기)
@@ -13,6 +14,7 @@
 // 실패하면 구글이 실패 알림 메일을 보낸다 (토큰 만료 등). 다시 실행해도 트리거가 겹치지 않는다
 var REPO = 'theddack/console-game-deals';
 var HOURS = [9, 19]; // KST, 게임 할인 수집 시각 (각 시각 10분 전후 ±15분)
+var HOTDEAL_HOURS = [9, 13, 17, 21]; // KST, 핫딜 확인 시각 (각 시각 40분 전후 ±15분, 게임 수집과 겹치지 않게)
 
 function dispatch_(workflow) {
   var token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');
@@ -58,5 +60,10 @@ function setupTriggers() {
       .inTimezone('Asia/Seoul')
       .create();
   }
-  ScriptApp.newTrigger('dispatchHotdeals').timeBased().everyMinutes(30).create();
+  for (var k = 0; k < HOTDEAL_HOURS.length; k++) {
+    ScriptApp.newTrigger('dispatchHotdeals')
+      .timeBased().atHour(HOTDEAL_HOURS[k]).nearMinute(40).everyDays(1)
+      .inTimezone('Asia/Seoul')
+      .create();
+  }
 }
