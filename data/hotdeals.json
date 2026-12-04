@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-04T13:11+09:00",
+ "updated": "2026-12-05T07:17+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109636",
+   "source": "루리웹",
+   "title": "[PSN] 잭 앤 덱스터 25주년 PSN 아바타 세트 (무료)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109636",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-05T03:06+09:00",
+   "first_seen": "2026-12-05T07:17+09:00"
+  },
   {
    "id": "루리웹:109621",
    "source": "루리웹",
@@ -82,46 +92,6 @@
    "kind": "game",
    "posted": "2026-11-29T10:58+09:00",
    "first_seen": "2026-11-29T16:48+09:00"
-  },
-  {
-   "id": "루리웹:109429",
-   "source": "루리웹",
-   "title": "[겜우리] PS5 진격의 거인 3 스페셜 트래져 박스 / 255,700원",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109429",
-   "price": 255700,
-   "kind": "game",
-   "posted": "2026-11-27T12:01+09:00",
-   "first_seen": "2026-11-27T19:02+09:00"
-  },
-  {
-   "id": "루리웹:109428",
-   "source": "루리웹",
-   "title": "[겜우리] PS5 식혼도 블루 피에타 리미티드 에디션 / 79,800원",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109428",
-   "price": 79800,
-   "kind": "game",
-   "posted": "2026-11-27T12:00+09:00",
-   "first_seen": "2026-11-27T19:02+09:00"
-  },
-  {
-   "id": "루리웹:109427",
-   "source": "루리웹",
-   "title": "[무신사] PS5 PRO 선착순 판매 11/28 오후8시 (1,298,000원)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109427",
-   "price": 1298000,
-   "kind": "device",
-   "posted": "2026-11-27T11:37+09:00",
-   "first_seen": "2026-11-27T19:02+09:00"
-  },
-  {
-   "id": "루리웹:109423",
-   "source": "루리웹",
-   "title": "H2몰 겨울할인 프로모션 마블코스믹인베이젼 디럭스 에디션 스위치1/2/PS5 할인",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109423",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-11-27T10:54+09:00",
-   "first_seen": "2026-11-27T19:02+09:00"
   }
  ]
 }
