@@ -1,10 +1,18 @@
 {
- "updated": "2026-12-03T12:33+09:00",
+ "updated": "2026-12-04T13:11+09:00",
  "errors": [],
- "fail_streak": {
-  "루리웹": 2
- },
+ "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109621",
+   "source": "루리웹",
+   "title": "[이마트] 일렉트로마트 스위치게임 10%할인",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109621",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-04T12:01+09:00",
+   "first_seen": "2026-12-04T13:11+09:00"
+  },
   {
    "id": "루리웹:109503",
    "source": "루리웹",
@@ -114,86 +122,6 @@
    "kind": "game",
    "posted": "2026-11-27T10:54+09:00",
    "first_seen": "2026-11-27T19:02+09:00"
-  },
-  {
-   "id": "루리웹:109417",
-   "source": "루리웹",
-   "title": "쿠팡로켓 플레이스테이션 PS5 콜 오브 듀티 모던 워페어 4",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109417",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-11-27T01:32+09:00",
-   "first_seen": "2026-11-27T02:30+09:00"
-  },
-  {
-   "id": "루리웹:109406",
-   "source": "루리웹",
-   "title": "[종료] 젤다의전설 ~꿈꾸는섬 재판매 시작 67,800",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109406",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-11-26T18:40+09:00",
-   "first_seen": "2026-11-27T02:30+09:00"
-  },
-  {
-   "id": "루리웹:109405",
-   "source": "루리웹",
-   "title": "[플레이샵] PS5 인왕 컬렉션 / 25,800원 / 무배",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109405",
-   "price": 25800,
-   "kind": "game",
-   "posted": "2026-11-26T18:04+09:00",
-   "first_seen": "2026-11-27T02:30+09:00"
-  },
-  {
-   "id": "루리웹:109401",
-   "source": "루리웹",
-   "title": "[소프라노] 스위치 캐슬베니아 벨몬트의 저주 (46,000원/3000원)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109401",
-   "price": 46000,
-   "kind": "game",
-   "posted": "2026-11-26T16:34+09:00",
-   "first_seen": "2026-11-27T02:30+09:00"
-  },
-  {
-   "id": "루리웹:109395",
-   "source": "루리웹",
-   "title": "[컴퓨존] [PS5]듀얼센스GTA 6 블랙 한정판 사업자한정 112,900",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109395",
-   "price": null,
-   "kind": "device",
-   "posted": "2026-11-26T11:26+09:00",
-   "first_seen": "2026-11-26T15:47+09:00"
-  },
-  {
-   "id": "루리웹:109390",
-   "source": "루리웹",
-   "title": "[닌텐도e샵] 낚시스피릿 6080원",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109390",
-   "price": 6080,
-   "kind": "game",
-   "posted": "2026-11-26T09:25+09:00",
-   "first_seen": "2026-11-26T15:47+09:00"
-  },
-  {
-   "id": "루리웹:109388",
-   "source": "루리웹",
-   "title": "[겜우리] NS 텀블팝 메모리즈 리미티드 에디션 박스 예약 판매 / 89,800원",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109388",
-   "price": 89800,
-   "kind": "game",
-   "posted": "2026-11-26T09:01+09:00",
-   "first_seen": "2026-11-26T15:47+09:00"
-  },
-  {
-   "id": "루리웹:109387",
-   "source": "루리웹",
-   "title": "[겜우리] NS2 닌텐도 스위치 2 본체 셀렉트 원 세트 / 798,000원",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109387",
-   "price": 798000,
-   "kind": "device",
-   "posted": "2026-11-26T09:00+09:00",
-   "first_seen": "2026-11-26T15:47+09:00"
   }
  ]
 }

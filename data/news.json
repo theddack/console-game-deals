@@ -1,9 +1,7 @@
 {
- "updated": "2026-12-03T12:34+09:00",
+ "updated": "2026-12-04T13:11+09:00",
  "errors": [],
- "fail_streak": {
-  "루리웹 콘솔 뉴스": 2
- },
+ "fail_streak": {},
  "items": [
   {
    "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367400",
