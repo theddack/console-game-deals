@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-05T07:17+09:00",
+ "updated": "2026-12-06T07:07+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109648",
+   "source": "루리웹",
+   "title": "[네이버]PS5/스1/스2 드래곤퀘스트 몬스터즈 4 한정판 224,800원",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109648",
+   "price": 224800,
+   "kind": "game",
+   "posted": "2026-12-05T19:54+09:00",
+   "first_seen": "2026-12-06T07:07+09:00"
+  },
+  {
+   "id": "루리웹:109646",
+   "source": "루리웹",
+   "title": "[네이버페이]닌텐도 스위치 2 본체 젤다의 전설 40주년 애니버서리 에디션",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109646",
+   "price": null,
+   "kind": "device",
+   "posted": "2026-12-05T18:33+09:00",
+   "first_seen": "2026-12-06T07:07+09:00"
+  },
+  {
+   "id": "루리웹:109643",
+   "source": "루리웹",
+   "title": "[쿠팡] 닌텐도 스위치 에이스컴뱃7 35500원",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109643",
+   "price": 35500,
+   "kind": "game",
+   "posted": "2026-12-05T15:35+09:00",
+   "first_seen": "2026-12-06T07:07+09:00"
+  },
+  {
+   "id": "루리웹:109642",
+   "source": "루리웹",
+   "title": "[롯데온] 플레이스테이션 기프트카드 5만원권 10% 할인 (45,120원/무료)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109642",
+   "price": 45120,
+   "kind": "game",
+   "posted": "2026-12-05T14:18+09:00",
+   "first_seen": "2026-12-06T07:07+09:00"
+  },
   {
    "id": "루리웹:109636",
    "source": "루리웹",
