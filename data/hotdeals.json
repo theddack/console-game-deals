@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-07T07:13+09:00",
+ "updated": "2026-12-08T12:57+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109690",
+   "source": "루리웹",
+   "title": "[쿠팡] ns 타이토 오퍼레이션 나이트 스트라이커즈 3.2만",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109690",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-07T22:09+09:00",
+   "first_seen": "2026-12-08T12:57+09:00"
+  },
+  {
+   "id": "루리웹:109683",
+   "source": "루리웹",
+   "title": "[플레이샵] PS5 파이널판타지16 15,800원 무료배송",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109683",
+   "price": 15800,
+   "kind": "game",
+   "posted": "2026-12-07T15:46+09:00",
+   "first_seen": "2026-12-08T12:57+09:00"
+  },
   {
    "id": "루리웹:109648",
    "source": "루리웹",
@@ -72,46 +92,6 @@
    "kind": "game",
    "posted": "2026-12-01T09:27+09:00",
    "first_seen": "2026-12-01T15:34+09:00"
-  },
-  {
-   "id": "루리웹:109485",
-   "source": "루리웹",
-   "title": "[플레이샵] ps5 하늘의 궤적2 한정판 133,300원",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109485",
-   "price": 133300,
-   "kind": "game",
-   "posted": "2026-11-30T20:20+09:00",
-   "first_seen": "2026-12-01T00:57+09:00"
-  },
-  {
-   "id": "루리웹:109483",
-   "source": "루리웹",
-   "title": "[네이버] 스위치 하늘의 궤적 the 1st (69,800/2,500)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109483",
-   "price": 2500,
-   "kind": "game",
-   "posted": "2026-11-30T15:58+09:00",
-   "first_seen": "2026-12-01T00:57+09:00"
-  },
-  {
-   "id": "루리웹:109479",
-   "source": "루리웹",
-   "title": "[한국PS스토어] 연말 할인 최대 75% 할인",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109479",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-11-30T11:25+09:00",
-   "first_seen": "2026-11-30T13:04+09:00"
-  },
-  {
-   "id": "루리웹:109478",
-   "source": "루리웹",
-   "title": "[겜우리] PS5 식혼도 블루피에타 한정판 (79800/2500)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109478",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-11-30T11:03+09:00",
-   "first_seen": "2026-11-30T13:04+09:00"
   }
  ]
 }
