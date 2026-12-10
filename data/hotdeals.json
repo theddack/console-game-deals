@@ -1,8 +1,68 @@
 {
- "updated": "2026-12-09T10:07+09:00",
+ "updated": "2026-12-10T14:27+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109766",
+   "source": "루리웹",
+   "title": "[카카오] PS5 GTA 6 82,800원(최대 78,800원)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109766",
+   "price": 82800,
+   "kind": "game",
+   "posted": "2026-12-10T14:12+09:00",
+   "first_seen": "2026-12-10T14:27+09:00"
+  },
+  {
+   "id": "루리웹:109764",
+   "source": "루리웹",
+   "title": "[네이버](NS2)[쿠폰 적용시]모험가 엘리엇 한정판 184,140원 무배",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109764",
+   "price": 184140,
+   "kind": "game",
+   "posted": "2026-12-10T12:57+09:00",
+   "first_seen": "2026-12-10T14:27+09:00"
+  },
+  {
+   "id": "루리웹:109761",
+   "source": "루리웹",
+   "title": "[겜우리] NS 아오오니 1 & 2 예약 판매 / 각 37,300원",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109761",
+   "price": 37300,
+   "kind": "game",
+   "posted": "2026-12-10T12:00+09:00",
+   "first_seen": "2026-12-10T14:27+09:00"
+  },
+  {
+   "id": "루리웹:109753",
+   "source": "루리웹",
+   "title": "[PSN] PS 2026 연말정산 PSN 아바타 (무료)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109753",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-10T02:25+09:00",
+   "first_seen": "2026-12-10T14:27+09:00"
+  },
+  {
+   "id": "루리웹:109747",
+   "source": "루리웹",
+   "title": "[닌텐도스토어]드래곤볼 파이터즈 [2,980]",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109747",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-10T00:10+09:00",
+   "first_seen": "2026-12-10T14:27+09:00"
+  },
+  {
+   "id": "루리웹:109744",
+   "source": "루리웹",
+   "title": "[무신사] PS5 포털 플레이어 미드나이트 블랙 (354,000원/무배)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109744",
+   "price": 354000,
+   "kind": "game",
+   "posted": "2026-12-09T18:44+09:00",
+   "first_seen": "2026-12-10T14:27+09:00"
+  },
   {
    "id": "루리웹:109690",
    "source": "루리웹",

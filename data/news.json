@@ -1,8 +1,16 @@
 {
- "updated": "2026-12-04T13:11+09:00",
+ "updated": "2026-12-10T14:27+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367990",
+   "source": "루리웹 콘솔 뉴스",
+   "title": "PS5 재고 부족, 블랙 프라이데이 판매에 타격",
+   "url": "https://bbs.ruliweb.com/news/board/1001/read/2367990",
+   "posted": "2026-12-10T10:29+09:00",
+   "first_seen": "2026-12-10T14:27+09:00"
+  },
   {
    "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367400",
    "source": "루리웹 콘솔 뉴스",
