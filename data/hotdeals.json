@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-10T14:27+09:00",
+ "updated": "2026-12-11T16:26+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109808",
+   "source": "루리웹",
+   "title": "[플레이샵] PS5 리틀나이트메어 3 미러에디션 88,000원 무배",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109808",
+   "price": 88000,
+   "kind": "game",
+   "posted": "2026-12-11T16:24+09:00",
+   "first_seen": "2026-12-11T16:26+09:00"
+  },
+  {
+   "id": "루리웹:109799",
+   "source": "루리웹",
+   "title": "[NS] 바이오쇼크 레거시 컬렉션 85%, 8,100원",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109799",
+   "price": 8100,
+   "kind": "game",
+   "posted": "2026-12-11T10:35+09:00",
+   "first_seen": "2026-12-11T16:26+09:00"
+  },
+  {
+   "id": "루리웹:109791",
+   "source": "루리웹",
+   "title": "[한국PS스토어] 더 게임 어워드 최대 50% 할인",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109791",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-11T07:52+09:00",
+   "first_seen": "2026-12-11T16:26+09:00"
+  },
+  {
+   "id": "루리웹:109788",
+   "source": "루리웹",
+   "title": "[PSN] 바이오쇼크 레거시 컬렉션 10,500원",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109788",
+   "price": 10500,
+   "kind": "game",
+   "posted": "2026-12-11T06:44+09:00",
+   "first_seen": "2026-12-11T16:26+09:00"
+  },
   {
    "id": "루리웹:109766",
    "source": "루리웹",
@@ -132,16 +172,6 @@
    "kind": "game",
    "posted": "2026-12-05T03:06+09:00",
    "first_seen": "2026-12-05T07:17+09:00"
-  },
-  {
-   "id": "루리웹:109621",
-   "source": "루리웹",
-   "title": "[이마트] 일렉트로마트 스위치게임 10%할인",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109621",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-12-04T12:01+09:00",
-   "first_seen": "2026-12-04T13:11+09:00"
   }
  ]
 }
