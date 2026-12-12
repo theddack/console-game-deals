@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-11T16:26+09:00",
+ "updated": "2026-12-12T16:22+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109818",
+   "source": "루리웹",
+   "title": "[하이마트] 젤다의전설 S/W 6종 구매시 40주년 애니버서리 핀뱃지 특전 증정",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109818",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-12T00:19+09:00",
+   "first_seen": "2026-12-12T16:22+09:00"
+  },
   {
    "id": "루리웹:109808",
    "source": "루리웹",
@@ -162,16 +172,6 @@
    "kind": "game",
    "posted": "2026-12-05T14:18+09:00",
    "first_seen": "2026-12-06T07:07+09:00"
-  },
-  {
-   "id": "루리웹:109636",
-   "source": "루리웹",
-   "title": "[PSN] 잭 앤 덱스터 25주년 PSN 아바타 세트 (무료)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109636",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-12-05T03:06+09:00",
-   "first_seen": "2026-12-05T07:17+09:00"
   }
  ]
 }
