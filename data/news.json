@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-13T14:48+09:00",
+ "updated": "2026-12-15T20:51+09:00",
  "errors": [],
- "fail_streak": {},
+ "fail_streak": {
+  "루리웹 콘솔 뉴스": 1
+ },
  "items": [
+  {
+   "id": "psblog:https://blog.ko.playstation.com/2026/12/14/20261214-psplus/",
+   "source": "PS 블로그",
+   "title": "12월 PlayStation Plus 게임 카탈로그: 아스트로봇, Mass Effect Legendary Edition, 진・삼국무쌍: ORIGINS 등",
+   "url": "https://blog.ko.playstation.com/2026/12/14/20261214-psplus/",
+   "posted": "2026-12-14T18:07+09:00",
+   "first_seen": "2026-12-15T20:51+09:00"
+  },
   {
    "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367990",
    "source": "루리웹 콘솔 뉴스",

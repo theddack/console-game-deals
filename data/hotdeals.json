@@ -1,7 +1,10 @@
 {
- "updated": "2026-12-13T14:48+09:00",
+ "updated": "2026-12-15T20:50+09:00",
  "errors": [],
- "fail_streak": {},
+ "fail_streak": {
+  "루리웹": 1,
+  "뽐뿌": 1
+ },
  "items": [
   {
    "id": "루리웹:109839",
@@ -142,26 +145,6 @@
    "kind": "game",
    "posted": "2026-12-09T18:44+09:00",
    "first_seen": "2026-12-10T14:27+09:00"
-  },
-  {
-   "id": "루리웹:109690",
-   "source": "루리웹",
-   "title": "[쿠팡] ns 타이토 오퍼레이션 나이트 스트라이커즈 3.2만",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109690",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-12-07T22:09+09:00",
-   "first_seen": "2026-12-08T12:57+09:00"
-  },
-  {
-   "id": "루리웹:109683",
-   "source": "루리웹",
-   "title": "[플레이샵] PS5 파이널판타지16 15,800원 무료배송",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109683",
-   "price": 15800,
-   "kind": "game",
-   "posted": "2026-12-07T15:46+09:00",
-   "first_seen": "2026-12-08T12:57+09:00"
   }
  ]
 }
