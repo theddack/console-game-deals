@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-15T20:50+09:00",
+ "updated": "2026-12-16T16:15+09:00",
  "errors": [],
- "fail_streak": {
-  "루리웹": 1,
-  "뽐뿌": 1
- },
+ "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:109916",
+   "source": "루리웹",
+   "title": "[네이버멤버십] NS2 시간의 오카리나(71900/무)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/109916",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-16T11:13+09:00",
+   "first_seen": "2026-12-16T16:15+09:00"
+  },
   {
    "id": "루리웹:109839",
    "source": "루리웹",

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-15T20:51+09:00",
+ "updated": "2026-12-16T16:15+09:00",
  "errors": [],
- "fail_streak": {
-  "루리웹 콘솔 뉴스": 1
- },
+ "fail_streak": {},
  "items": [
+  {
+   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2368546",
+   "source": "루리웹 콘솔 뉴스",
+   "title": "《PSPlus게임카탈로그》 2027년 1월 중 마지막 플레이 기회 리스트",
+   "url": "https://bbs.ruliweb.com/news/board/1001/read/2368546",
+   "posted": "2026-12-16T13:40+09:00",
+   "first_seen": "2026-12-16T16:15+09:00"
+  },
   {
    "id": "psblog:https://blog.ko.playstation.com/2026/12/14/20261214-psplus/",
    "source": "PS 블로그",
@@ -108,14 +114,6 @@
    "url": "https://bbs.ruliweb.com/news/board/1001/read/2366543",
    "posted": "2026-11-17T09:06+09:00",
    "first_seen": "2026-11-17T09:56+09:00"
-  },
-  {
-   "id": "psblog:https://blog.ko.playstation.com/2026/11/16/20261116-bf/",
-   "source": "PS 블로그",
-   "title": "PlayStation '2026 Black Friday' 프로모션 진행",
-   "url": "https://blog.ko.playstation.com/2026/11/16/20261116-bf/",
-   "posted": "2026-11-16T10:00+09:00",
-   "first_seen": "2026-11-16T16:01+09:00"
   }
  ]
 }
