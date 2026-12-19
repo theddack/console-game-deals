@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-19T04:27+09:00",
+ "updated": "2026-12-20T03:58+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:110036",
+   "source": "루리웹",
+   "title": "[겜우리](ps5)드퀘 몬스터즈4 한정판 구성품만 188,000원무배",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110036",
+   "price": 188000,
+   "kind": "game",
+   "posted": "2026-12-19T15:29+09:00",
+   "first_seen": "2026-12-20T03:58+09:00"
+  },
+  {
+   "id": "루리웹:110029",
+   "source": "루리웹",
+   "title": "[플레이샵](ps5)고스트 오브 요테이 한정판 89800원 무배",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110029",
+   "price": 89800,
+   "kind": "game",
+   "posted": "2026-12-19T10:52+09:00",
+   "first_seen": "2026-12-20T03:58+09:00"
+  },
   {
    "id": "루리웹:109997",
    "source": "루리웹",
@@ -82,16 +102,6 @@
    "kind": "game",
    "posted": "2026-12-13T00:20+09:00",
    "first_seen": "2026-12-13T14:48+09:00"
-  },
-  {
-   "id": "루리웹:109818",
-   "source": "루리웹",
-   "title": "[하이마트] 젤다의전설 S/W 6종 구매시 40주년 애니버서리 핀뱃지 특전 증정",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109818",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-12-12T00:19+09:00",
-   "first_seen": "2026-12-12T16:22+09:00"
   }
  ]
 }
