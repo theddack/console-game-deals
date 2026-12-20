@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-20T03:58+09:00",
+ "updated": "2026-12-21T03:59+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:110068",
+   "source": "루리웹",
+   "title": "[예판런] PS5 더 블러드 오브 던워커 39800 / 네멤 무배",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110068",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-21T03:42+09:00",
+   "first_seen": "2026-12-21T03:59+09:00"
+  },
   {
    "id": "루리웹:110036",
    "source": "루리웹",
@@ -72,36 +82,6 @@
    "kind": "game",
    "posted": "2026-12-16T11:13+09:00",
    "first_seen": "2026-12-16T16:15+09:00"
-  },
-  {
-   "id": "루리웹:109839",
-   "source": "루리웹",
-   "title": "[29CM] 스위치2 포켓몬스터 ZA 합본팩(90,000/무료)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109839",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-12-13T13:57+09:00",
-   "first_seen": "2026-12-13T14:48+09:00"
-  },
-  {
-   "id": "뽐뿌:756130",
-   "source": "뽐뿌",
-   "title": "[네이버멤버십] 스위치2 젤다의전설 시간의 오카리나 리메이크(67,000/무배)",
-   "url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756130",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-12-13T12:52+09:00",
-   "first_seen": "2026-12-13T14:48+09:00"
-  },
-  {
-   "id": "루리웹:109833",
-   "source": "루리웹",
-   "title": "[네이버쇼핑] ps5 마블 울버린/ 30,000원/무료",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109833",
-   "price": 30000,
-   "kind": "game",
-   "posted": "2026-12-13T00:20+09:00",
-   "first_seen": "2026-12-13T14:48+09:00"
   }
  ]
 }
