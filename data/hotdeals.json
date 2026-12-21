@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-21T03:59+09:00",
+ "updated": "2026-12-22T07:20+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:110088",
+   "source": "루리웹",
+   "title": "[닌텐도스토어] 피트니스 복싱 북두의 권 [7,980]",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110088",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-21T21:29+09:00",
+   "first_seen": "2026-12-22T07:20+09:00"
+  },
+  {
+   "id": "루리웹:110076",
+   "source": "루리웹",
+   "title": "[소프라노] ps5 콜 오브 듀티 모던 워페어4 70,900원/무료배송",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110076",
+   "price": 70900,
+   "kind": "game",
+   "posted": "2026-12-21T10:32+09:00",
+   "first_seen": "2026-12-22T07:20+09:00"
+  },
+  {
+   "id": "루리웹:110070",
+   "source": "루리웹",
+   "title": "[한국PS스토어] 홀리데이 세일 최대 75% 할인",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110070",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-21T07:03+09:00",
+   "first_seen": "2026-12-22T07:20+09:00"
+  },
   {
    "id": "루리웹:110068",
    "source": "루리웹",

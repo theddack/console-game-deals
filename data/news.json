@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-21T03:59+09:00",
+ "updated": "2026-12-22T07:21+09:00",
  "errors": [],
- "fail_streak": {},
+ "fail_streak": {
+  "PS 블로그": 1
+ },
  "items": [
   {
    "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2368546",
@@ -82,14 +84,6 @@
    "url": "https://bbs.ruliweb.com/news/board/1001/read/2367069",
    "posted": "2026-11-25T01:39+09:00",
    "first_seen": "2026-11-25T07:18+09:00"
-  },
-  {
-   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2366906",
-   "source": "루리웹 콘솔 뉴스",
-   "title": "마블 울버린 블프를 맞아 PS5버전 출시 이후 첫 할인 50달러에 판매",
-   "url": "https://bbs.ruliweb.com/news/board/1001/read/2366906",
-   "posted": "2026-11-21T17:10+09:00",
-   "first_seen": "2026-11-21T18:25+09:00"
   }
  ]
 }
