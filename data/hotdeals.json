@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-22T07:20+09:00",
+ "updated": "2026-12-23T05:39+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:110119",
+   "source": "루리웹",
+   "title": "[닌텐도] Gordian Quest 90% 할인 2,640원",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110119",
+   "price": 2640,
+   "kind": "game",
+   "posted": "2026-12-23T00:41+09:00",
+   "first_seen": "2026-12-23T05:39+09:00"
+  },
+  {
+   "id": "루리웹:110112",
+   "source": "루리웹",
+   "title": "[네이버]ps5 파이널판타지 택틱스 이발리스 크로니클즈 33,800원유배",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110112",
+   "price": 33800,
+   "kind": "game",
+   "posted": "2026-12-22T18:59+09:00",
+   "first_seen": "2026-12-23T05:39+09:00"
+  },
+  {
+   "id": "루리웹:110106",
+   "source": "루리웹",
+   "title": "[예판런] PS5 드래곤퀘스트 7: 리이매진드 29800원 / 배송비 2500원",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110106",
+   "price": 29800,
+   "kind": "game",
+   "posted": "2026-12-22T15:44+09:00",
+   "first_seen": "2026-12-23T05:39+09:00"
+  },
+  {
+   "id": "루리웹:110102",
+   "source": "루리웹",
+   "title": "[닌텐도스토어] 아틀리에 시리즈 세일(유미아 60% 등)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110102",
+   "price": null,
+   "kind": "game",
+   "posted": "2026-12-22T10:46+09:00",
+   "first_seen": "2026-12-23T05:39+09:00"
+  },
   {
    "id": "루리웹:110088",
    "source": "루리웹",
