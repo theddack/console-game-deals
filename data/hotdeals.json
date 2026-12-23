@@ -1,8 +1,28 @@
 {
- "updated": "2026-12-23T05:39+09:00",
+ "updated": "2026-12-24T05:23+09:00",
  "errors": [],
  "fail_streak": {},
  "items": [
+  {
+   "id": "루리웹:110142",
+   "source": "루리웹",
+   "title": "[지마켓] PS5듀얼센스 엣지 무선컨트롤러 블랙(295,740원/무료)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110142",
+   "price": 295740,
+   "kind": "device",
+   "posted": "2026-12-23T17:36+09:00",
+   "first_seen": "2026-12-24T05:23+09:00"
+  },
+  {
+   "id": "루리웹:110131",
+   "source": "루리웹",
+   "title": "[대원샵] 닌텐도 소프트웨어 균일가 택일 (19,800원)",
+   "url": "https://bbs.ruliweb.com/market/board/1020/read/110131",
+   "price": 19800,
+   "kind": "game",
+   "posted": "2026-12-23T11:37+09:00",
+   "first_seen": "2026-12-24T05:23+09:00"
+  },
   {
    "id": "루리웹:110119",
    "source": "루리웹",
@@ -142,16 +162,6 @@
    "kind": "device",
    "posted": "2026-12-17T17:17+09:00",
    "first_seen": "2026-12-18T04:29+09:00"
-  },
-  {
-   "id": "루리웹:109916",
-   "source": "루리웹",
-   "title": "[네이버멤버십] NS2 시간의 오카리나(71900/무)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109916",
-   "price": null,
-   "kind": "game",
-   "posted": "2026-12-16T11:13+09:00",
-   "first_seen": "2026-12-16T16:15+09:00"
   }
  ]
 }
