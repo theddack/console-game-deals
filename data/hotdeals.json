@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-24T05:23+09:00",
+ "updated": "2026-12-25T05:27+09:00",
  "errors": [],
- "fail_streak": {},
+ "fail_streak": {
+  "루리웹": 1
+ },
  "items": [
   {
    "id": "루리웹:110142",
@@ -132,36 +134,6 @@
    "kind": "device",
    "posted": "2026-12-18T16:14+09:00",
    "first_seen": "2026-12-19T04:27+09:00"
-  },
-  {
-   "id": "루리웹:109972",
-   "source": "루리웹",
-   "title": "[네이버쇼핑] 넨도로이드 젤다의 전설 툰링크 ₩39,830",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109972",
-   "price": 39830,
-   "kind": "game",
-   "posted": "2026-12-18T02:11+09:00",
-   "first_seen": "2026-12-18T04:29+09:00"
-  },
-  {
-   "id": "루리웹:109960",
-   "source": "루리웹",
-   "title": "[닌텐도e숍] 디아블로4 증오의 시대 컬렉션(~12/31) (58,420원)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109960",
-   "price": 58420,
-   "kind": "game",
-   "posted": "2026-12-17T23:53+09:00",
-   "first_seen": "2026-12-18T04:29+09:00"
-  },
-  {
-   "id": "루리웹:109951",
-   "source": "루리웹",
-   "title": "[이마트] 디지털그랩 스위치2 프로콘 카드할인 (87,840/0)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/109951",
-   "price": null,
-   "kind": "device",
-   "posted": "2026-12-17T17:17+09:00",
-   "first_seen": "2026-12-18T04:29+09:00"
   }
  ]
 }
