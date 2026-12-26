@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-26T05:26+09:00",
- "errors": [],
+ "updated": "2026-12-27T04:18+09:00",
+ "errors": [
+  "루리웹 콘솔 뉴스"
+ ],
  "fail_streak": {
-  "루리웹 콘솔 뉴스": 2
+  "루리웹 콘솔 뉴스": 3
  },
  "items": [
   {
@@ -44,38 +46,6 @@
    "url": "https://bbs.ruliweb.com/news/board/1001/read/2367313",
    "posted": "2026-11-29T09:44+09:00",
    "first_seen": "2026-11-29T16:48+09:00"
-  },
-  {
-   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367176",
-   "source": "루리웹 콘솔 뉴스",
-   "title": "12월 국내 PS Plus 에센셜 월간 게임 발표",
-   "url": "https://bbs.ruliweb.com/news/board/1001/read/2367176",
-   "posted": "2026-11-26T13:28+09:00",
-   "first_seen": "2026-11-26T15:47+09:00"
-  },
-  {
-   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367169",
-   "source": "루리웹 콘솔 뉴스",
-   "title": "일본 12월 PS Plus 에센셜 월간 게임",
-   "url": "https://bbs.ruliweb.com/news/board/1001/read/2367169",
-   "posted": "2026-11-26T12:14+09:00",
-   "first_seen": "2026-11-26T15:47+09:00"
-  },
-  {
-   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367142",
-   "source": "루리웹 콘솔 뉴스",
-   "title": "북미/유럽 12월 PS Plus 에센셜 혜택 발표",
-   "url": "https://bbs.ruliweb.com/news/board/1001/read/2367142",
-   "posted": "2026-11-26T01:30+09:00",
-   "first_seen": "2026-11-26T08:44+09:00"
-  },
-  {
-   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367141",
-   "source": "루리웹 콘솔 뉴스",
-   "title": "GTA 6 출시로 미국에서 블랙 프라이데이 전부터 PS5 콘솔 품절 사태 발생",
-   "url": "https://bbs.ruliweb.com/news/board/1001/read/2367141",
-   "posted": "2026-11-26T00:53+09:00",
-   "first_seen": "2026-11-26T08:44+09:00"
   }
  ]
 }
