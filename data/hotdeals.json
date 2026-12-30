@@ -1,31 +1,10 @@
 {
- "updated": "2026-12-30T06:43+09:00",
+ "updated": "2026-12-31T06:01+09:00",
  "errors": [
   "루리웹"
  ],
  "fail_streak": {
-  "루리웹": 6
+  "루리웹": 7
  },
- "items": [
-  {
-   "id": "루리웹:110142",
-   "source": "루리웹",
-   "title": "[지마켓] PS5듀얼센스 엣지 무선컨트롤러 블랙(295,740원/무료)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/110142",
-   "price": 295740,
-   "kind": "device",
-   "posted": "2026-12-23T17:36+09:00",
-   "first_seen": "2026-12-24T05:23+09:00"
-  },
-  {
-   "id": "루리웹:110131",
-   "source": "루리웹",
-   "title": "[대원샵] 닌텐도 소프트웨어 균일가 택일 (19,800원)",
-   "url": "https://bbs.ruliweb.com/market/board/1020/read/110131",
-   "price": 19800,
-   "kind": "game",
-   "posted": "2026-12-23T11:37+09:00",
-   "first_seen": "2026-12-24T05:23+09:00"
-  }
- ]
+ "items": []
 }
