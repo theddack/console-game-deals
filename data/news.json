@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T06:03+09:00",
+ "updated": "2027-01-01T06:13+09:00",
  "errors": [
   "루리웹 콘솔 뉴스"
  ],
  "fail_streak": {
-  "루리웹 콘솔 뉴스": 7
+  "루리웹 콘솔 뉴스": 8
  },
  "items": [
   {
@@ -30,14 +30,6 @@
    "url": "https://bbs.ruliweb.com/news/board/1001/read/2367990",
    "posted": "2026-12-10T10:29+09:00",
    "first_seen": "2026-12-10T14:27+09:00"
-  },
-  {
-   "id": "rulinews:https://bbs.ruliweb.com/news/board/1001/read/2367400",
-   "source": "루리웹 콘솔 뉴스",
-   "title": "12월 국내 PS Plus 에센셜 월간 게임 등록",
-   "url": "https://bbs.ruliweb.com/news/board/1001/read/2367400",
-   "posted": "2026-12-01T10:06+09:00",
-   "first_seen": "2026-12-01T15:34+09:00"
   }
  ]
 }
